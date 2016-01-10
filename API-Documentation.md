@@ -20,10 +20,10 @@ The page for creating a user or logging in.
 
 ## API Endpoints
 
-### ```/n.json``` (POST-only)
+### [```/n.json``` (POST-only)](https://github.com/buckbaskin/notary/wiki/Notes-API-Endpoint)
 
 The notes endpoint. Use this for creating, reading, modifying or deleting notes, as well as notebooks, tags and searches.
 
-### ```/u.json``` (POST-only)
+### [```/u.json``` (POST-only)](https://github.com/buckbaskin/notary/wiki/User-API-Endpoint)
 
 The user endpoint. User this for creating, reading, modifying or deleting a user, as well as logging in and other functionality.
